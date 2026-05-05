@@ -1,0 +1,13 @@
+{
+  "wallets": [
+    {
+      "address": "0xYourEthereumAddress",
+      "chain": "ethereum"
+    }
+  ],
+  "risk_tolerance": "medium",
+  "api_keys": {
+    "coingecko": "",
+    "etherscan": ""
+  }
+}
