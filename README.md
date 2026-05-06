@@ -42,3 +42,4 @@ crypto_pulse/
 ## License
 
 MIT
+
