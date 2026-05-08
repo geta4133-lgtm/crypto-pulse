@@ -176,3 +176,4 @@ class RiskAnalyzer:
             return "REDUCE - High risk, take profits"
         else:
             return "EXIT - Very high risk, reconsider position"
+
