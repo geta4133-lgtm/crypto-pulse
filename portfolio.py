@@ -98,3 +98,4 @@ class Portfolio:
             "holdings_count": len(self._holdings_cache or []),
             "timestamp": datetime.now().isoformat()
         }
+
