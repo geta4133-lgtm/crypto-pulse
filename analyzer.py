@@ -177,3 +177,4 @@ class RiskAnalyzer:
         else:
             return "EXIT - Very high risk, reconsider position"
 
+
