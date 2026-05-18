@@ -41,3 +41,4 @@ def truncate_address(addr, chars=6):
     if len(addr) <= chars * 2 + 3:
         return addr
     return f"{addr[:chars]}...{addr[-chars:]}"
+
