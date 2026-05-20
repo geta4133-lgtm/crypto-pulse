@@ -94,3 +94,4 @@ class ReportGenerator:
             f"{len(holdings)} tokens | "
             f"Top: {top_str}"
         )
+
