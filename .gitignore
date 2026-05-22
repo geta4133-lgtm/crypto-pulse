@@ -12,3 +12,4 @@ venv/
 config.local.json
 *.log
 .DS_Store
+build_commits.sh
